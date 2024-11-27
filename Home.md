@@ -1,4 +1,4 @@
-# Welcome to the Wikinow wiki, funny isn't it :)
+# Welcome!
 
 Well, you don't have to learn many things, since you are already an expert at markdown.
 
